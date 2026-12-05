@@ -61,6 +61,9 @@
 ## 📫 Connect With Me
 
 <p>
+  <a href="https://jomalsanish.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio_Website-205B47?style=for-the-badge" alt="Visit my portfolio website" />
+  </a>
   <a href="https://linkedin.com/in/jomalsanish">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
